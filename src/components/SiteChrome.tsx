@@ -21,7 +21,7 @@ export function Header({ active }: { active: string }) {
         >
           <img
             className="brand-avatar"
-            src="/Waving%20Chibi%20in%20Black%20New%20Balance%20Tee.png"
+            src="Waving%20Chibi%20in%20Black%20New%20Balance%20Tee.png"
             alt=""
             aria-hidden="true"
           />
@@ -60,7 +60,7 @@ export function Footer() {
           </div>
           <img
             className="footer-face"
-            src="/Waving%20Chibi%20in%20Black%20New%20Balance%20Tee.png"
+            src="Waving%20Chibi%20in%20Black%20New%20Balance%20Tee.png"
             alt=""
             aria-hidden="true"
           />

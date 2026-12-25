@@ -58,7 +58,7 @@ export function BioPage() {
         </div>
         <div className="portrait-frame">
           <img
-            src="/WhatsApp Image 2026-12-24 at 16.12.51.jpeg"
+            src="WhatsApp Image 2026-12-24 at 16.12.51.jpeg"
             alt="Potret seorang psikiater"
           />
         </div>
@@ -95,7 +95,7 @@ export function BioPage() {
             </p>
             <div className="meme-art">
               <img
-                src="/WhatsApp Image 2026-12-24 at 21.25.52.jpeg"
+                src="WhatsApp Image 2026-12-24 at 21.25.52.jpeg"
                 alt="Foto Faiz sedang tersenyum"
               />
             </div>
@@ -171,7 +171,7 @@ export function BioPage() {
           <div className="two-col collab-intro">
             <img
               className="event-photo"
-              src="/WhatsApp Image 2026-12-25 at 05.22.46.jpeg"
+              src="WhatsApp Image 2026-12-25 at 05.22.46.jpeg"
               alt="Diskusi di sebuah acara"
             />
             <div>
