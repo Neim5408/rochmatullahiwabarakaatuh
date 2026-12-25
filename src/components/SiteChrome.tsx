@@ -1,13 +1,11 @@
 import { useEffect, useRef } from "react";
 import type { ReactNode } from "react";
-
-export const santriBookCover =
-  "/Santri%20Kok%20Gituh_%20%E2%80%93%20Faiz%20Rochmatullah.png";
+import { assetUrl, routeHref } from "../paths";
 
 const links = [
-  { label: "Bio", href: "/" },
-  { label: "Event", href: "/event" },
-  { label: "Ebook", href: "/ebook" },
+  { label: "Bio", href: routeHref("/") },
+  { label: "Event", href: routeHref("/event") },
+  { label: "Ebook", href: routeHref("/ebook") },
 ];
 
 export function Header({ active }: { active: string }) {
@@ -16,12 +14,12 @@ export function Header({ active }: { active: string }) {
       <div className="header-inner">
         <a
           className="brand"
-          href="/"
+          href={routeHref("/")}
           aria-label="NuaiMan — Faiz Rochmatullah, halaman utama"
         >
           <img
             className="brand-avatar"
-            src="Waving%20Chibi%20in%20Black%20New%20Balance%20Tee.png"
+            src={assetUrl("Waving Chibi in Black New Balance Tee.png")}
             alt=""
             aria-hidden="true"
           />
@@ -60,7 +58,7 @@ export function Footer() {
           </div>
           <img
             className="footer-face"
-            src="Waving%20Chibi%20in%20Black%20New%20Balance%20Tee.png"
+            src={assetUrl("Waving Chibi in Black New Balance Tee.png")}
             alt=""
             aria-hidden="true"
           />

@@ -3,8 +3,8 @@ import {
   ButtonLink,
   Eyebrow,
   Page,
-  santriBookCover,
 } from "../../components/SiteChrome";
+import { assetUrl, routeHref, santriBookCover } from "../../paths";
 
 const partners = [
   "NaNaNu",
@@ -52,13 +52,13 @@ export function BioPage() {
             sedih, kadang suka seneng. Tapi, Aku selalu berusaha untuk tetap
             positif dan menebar kebaikan.
           </p>
-          <ButtonLink href="/event">
+          <ButtonLink href={routeHref("/event")}>
             Dengerin Introvert Bercerita&nbsp; →
           </ButtonLink>
         </div>
         <div className="portrait-frame">
           <img
-            src="WhatsApp Image 2026-12-24 at 16.12.51.jpeg"
+            src={assetUrl("WhatsApp Image 2026-12-24 at 16.12.51.jpeg")}
             alt="Potret seorang psikiater"
           />
         </div>
@@ -95,7 +95,7 @@ export function BioPage() {
             </p>
             <div className="meme-art">
               <img
-                src="WhatsApp Image 2026-12-24 at 21.25.52.jpeg"
+                src={assetUrl("WhatsApp Image 2026-12-24 at 21.25.52.jpeg")}
                 alt="Foto Faiz sedang tersenyum"
               />
             </div>
@@ -171,7 +171,7 @@ export function BioPage() {
           <div className="two-col collab-intro">
             <img
               className="event-photo"
-              src="WhatsApp Image 2026-12-25 at 05.22.46.jpeg"
+              src={assetUrl("WhatsApp Image 2026-12-25 at 05.22.46.jpeg")}
               alt="Diskusi di sebuah acara"
             />
             <div>
@@ -182,7 +182,7 @@ export function BioPage() {
                 random, atau sekadar ngobrol seru bareng teman-teman soal
                 kehidupan dan pengembangan diri.
               </p>
-              <a className="text-link" href="/event">
+              <a className="text-link" href={routeHref("/event")}>
                 Lihat detail Event &amp; Experience →
               </a>
             </div>
@@ -220,8 +220,8 @@ export function BioPage() {
               nya, Aku sampai berpikir "Kok ada ya orang yang seperti ini?"
             </p>
             <div className="button-row">
-              <ButtonLink href="/ebook">Lihat e-book-nya ↗</ButtonLink>
-              <ButtonLink href="/ebook" outline>
+              <ButtonLink href={routeHref("/ebook")}>Lihat e-book-nya ↗</ButtonLink>
+              <ButtonLink href={routeHref("/ebook")} outline>
                 Semua e-book&nbsp; →
               </ButtonLink>
             </div>

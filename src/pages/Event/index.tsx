@@ -1,4 +1,5 @@
 import { ButtonLink, Eyebrow, Page } from "../../components/SiteChrome";
+import { assetUrl } from "../../paths";
 
 export function EventPage() {
   return (
@@ -80,7 +81,7 @@ export function EventPage() {
             </p>
             <div className="cartoon-note">
               <img
-                src="84bbbbd648a21cdab1975aaeedc11ffc.jpg"
+                src={assetUrl("84bbbbd648a21cdab1975aaeedc11ffc.jpg")}
                 alt="Foto bersama tiga orang di sebuah meja"
               />
               <b>
@@ -108,7 +109,7 @@ export function EventPage() {
           </div>
           <img
             className="level-poster"
-            src="Gemini_Generated_Image_f17ce71af3e663c4.jpeg"
+            src={assetUrl("Gemini_Generated_Image_f17ce71af3e663c4.jpeg")}
             alt="Ilustrasi Level Orang JosJis dengan tiga karakter"
           />
         </div>

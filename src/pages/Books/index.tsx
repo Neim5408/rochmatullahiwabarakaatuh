@@ -1,8 +1,8 @@
 import {
   Eyebrow,
   Page,
-  santriBookCover,
 } from "../../components/SiteChrome";
+import { assetUrl, santriBookCover } from "../../paths";
 
 const books = [
   {
@@ -17,7 +17,7 @@ const books = [
   {
     id: "manusia-manusia-unik",
     title: "Manusia Manusia Unik",
-    image: "/Sampul%20E-Book%20Manusia%20Manusia%20Unik.png",
+    image: assetUrl("Sampul E-Book Manusia Manusia Unik.png"),
     description:
       "Sebuah buku tentang keunikan manusia dalam berbagai konteks kehidupan.",
     detail:
